@@ -1,0 +1,18 @@
+[
+    {
+        "id": 1,
+        "title": "Welcome to Articles Blog",
+        "description": "A sample article demonstrating how to use this blog platform and add new articles.",
+        "date": "2024-01-15",
+        "file": "articles/welcome.html",
+        "category": "General"
+    },
+    {
+        "id": 2,
+        "title": "Sample Markdown Article",
+        "description": "An example article written in Markdown format to demonstrate the Markdown support.",
+        "date": "2024-01-20",
+        "file": "articles/sample-article.md",
+        "category": "General"
+    }
+]

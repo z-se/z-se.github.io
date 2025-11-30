@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - Articles Blog</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        .about-content {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 60px 0;
+            animation: fadeInUp 0.6s ease;
+        }
+        
+        .about-content h1 {
+            font-size: 3rem;
+            font-weight: 700;
+            margin-bottom: 24px;
+            background: linear-gradient(135deg, var(--text-primary), var(--text-secondary));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .about-content h2 {
+            font-size: 1.5rem;
+            font-weight: 600;
+            margin-top: 40px;
+            margin-bottom: 16px;
+            color: var(--accent);
+        }
+        
+        .about-content p {
+            color: var(--text-secondary);
+            font-size: 1.1rem;
+            line-height: 1.8;
+            margin-bottom: 20px;
+        }
+        
+        .about-content a {
+            color: var(--accent);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+        
+        .about-content a:hover {
+            color: var(--accent-hover);
+            text-decoration: underline;
+        }
+        
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 40px;
+            color: var(--text-secondary);
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+        
+        .back-link:hover {
+            color: var(--accent);
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <a href="index.html" class="logo">Articles</a>
+                <div class="nav-links">
+                    <a href="index.html" class="nav-link">Home</a>
+                    <a href="about.html" class="nav-link active">About</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container">
+        <a href="index.html" class="back-link">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M19 12H5M12 19l-7-7 7-7"/>
+            </svg>
+            Back to Home
+        </a>
+        
+        <div class="about-content">
+            <h1>About</h1>
+            
+            <p>
+                Welcome to Articles Blog, a modern and elegant platform for sharing knowledge, insights, and stories. 
+                This blog is designed with simplicity and elegance in mind, providing a clean reading experience 
+                focused on content.
+            </p>
+            
+            <h2>Our Mission</h2>
+            <p>
+                Our mission is to create a space where ideas can flourish and knowledge can be shared freely. 
+                We believe in the power of well-written articles to inspire, educate, and connect people.
+            </p>
+            
+            <h2>Features</h2>
+            <p>
+                This blog platform offers a modern dark theme, powerful search functionality, category filtering, 
+                and a clean, distraction-free reading experience. All articles are carefully curated and organized 
+                for easy discovery.
+            </p>
+            
+            <h2>Get in Touch</h2>
+            <p>
+                If you have any questions, suggestions, or would like to contribute, feel free to reach out. 
+                We're always open to new ideas and collaborations.
+            </p>
+            
+            <p>
+                <a href="index.html">Browse articles</a> to start exploring our content.
+            </p>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Articles Blog. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
+

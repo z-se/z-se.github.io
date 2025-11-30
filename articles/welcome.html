@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome to Articles Blog</title>
+    <link rel="stylesheet" href="../style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        .navbar-full {
+            width: 100%;
+            padding: 16px 48px;
+        }
+        
+        .nav-content-full {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .back-link-wrapper {
+            width: 100%;
+            background-color: var(--bg-secondary);
+            border-bottom: 1px solid var(--border);
+            padding: 16px 48px;
+        }
+        
+        .back-link-wrapper .back-link {
+            display: inline-flex;
+            margin: 0;
+        }
+        
+        .article-wrapper {
+            min-height: calc(100vh - 200px);
+        }
+        
+        .article-content {
+            background-color: var(--bg-card);
+            border: none;
+            border-top: 1px solid var(--border);
+            border-bottom: 1px solid var(--border);
+            padding: 60px 48px;
+            margin: 0;
+            line-height: 1.8;
+            animation: fadeInUp 0.6s ease;
+            width: 100%;
+            max-width: 100%;
+        }
+        
+        @media (max-width: 768px) {
+            .navbar-full {
+                padding: 16px 24px;
+            }
+            
+            .back-link-wrapper {
+                padding: 16px 24px;
+            }
+            
+            .article-content {
+                padding: 40px 24px;
+            }
+        }
+        
+        .article-content h1 {
+            color: var(--text-primary);
+            margin-bottom: 24px;
+            font-size: 2.5rem;
+            font-weight: 700;
+            line-height: 1.2;
+        }
+        
+        .article-content h2 {
+            color: var(--accent);
+            margin-top: 40px;
+            margin-bottom: 16px;
+            font-size: 1.5rem;
+            font-weight: 600;
+        }
+        
+        .article-content p {
+            color: var(--text-secondary);
+            margin-bottom: 20px;
+            font-size: 1.05rem;
+        }
+        
+        .article-content ol {
+            color: var(--text-secondary);
+            margin: 20px 0;
+            padding-right: 24px;
+        }
+        
+        .article-content li {
+            margin-bottom: 12px;
+            font-size: 1.05rem;
+        }
+        
+        .article-content code {
+            background-color: var(--bg-tertiary);
+            color: var(--accent);
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-size: 0.9em;
+            border: 1px solid var(--border);
+        }
+        
+        .article-content pre {
+            background-color: var(--bg-tertiary);
+            border: 1px solid var(--border);
+            padding: 20px;
+            border-radius: 8px;
+            overflow-x: auto;
+            margin: 20px 0;
+        }
+        
+        .article-content pre code {
+            background: none;
+            border: none;
+            padding: 0;
+            color: var(--text-primary);
+            font-family: 'Courier New', monospace;
+        }
+        
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 40px;
+            color: var(--text-secondary);
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+        
+        .back-link:hover {
+            color: var(--accent);
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-full">
+        <div class="nav-content-full">
+            <a href="../index.html" class="logo">Articles</a>
+            <div class="nav-links">
+                <a href="../index.html" class="nav-link">Home</a>
+                <a href="../about.html" class="nav-link">About</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="back-link-wrapper">
+        <a href="../index.html" class="back-link">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M19 12H5M12 19l-7-7 7-7"/>
+            </svg>
+            Back to Home
+        </a>
+    </div>
+
+    <main>
+        <div class="article-wrapper">
+            <article class="article-content">
+            <h1>Welcome to Articles Blog</h1>
+            
+            <p>This is a sample article that demonstrates how to use this blog platform.</p>
+            
+            <h2>How to Add a New Article?</h2>
+            
+            <p>To add a new article, follow these steps:</p>
+            
+            <ol>
+                <li>Create a new HTML file in the <code>articles/</code> folder (e.g., <code>articles/my-article.html</code>)</li>
+                <li>Write your article content in this file</li>
+                <li>Open the <code>articles.json</code> file</li>
+                <li>Add a new object to the array with this format:</li>
+            </ol>
+            
+            <pre><code>{
+    "id": 2,
+    "title": "Your Article Title",
+    "description": "Short description of your article",
+    "date": "2024-01-20",
+    "file": "articles/my-article.html",
+    "category": "Category Name"
+}</code></pre>
+            
+            <h2>Features</h2>
+            
+            <p>This blog platform includes:</p>
+            
+            <ul style="color: var(--text-secondary); margin: 20px 0; padding-right: 24px;">
+                <li>Modern dark theme design</li>
+                <li>Search functionality</li>
+                <li>Category filtering</li>
+                <li>Smooth animations and transitions</li>
+                <li>Responsive design for all devices</li>
+            </ul>
+            
+            <p>Articles are automatically displayed on the homepage!</p>
+            </article>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Articles Blog. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
